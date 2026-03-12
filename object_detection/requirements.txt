@@ -1,0 +1,5 @@
+tensorflow==1.15.0
+opencv-python
+numpy
+pythermalcomfort
+protobuf==3.20.3
